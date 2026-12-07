@@ -2,9 +2,9 @@
 
 A two-part open-source tool for collecting public Telegram MTProto proxies and checking which ones actually work on a given Windows PC. The same app can also run headless on an office Windows 10 VM and refresh a shared Google Doc for staff who do not have a PC at hand.
 
-**Status:** specified. Requirements and design decisions were agreed on 7 December 2026. Implementation has not started, and this repository has not been published yet.
+**Status:** specified. Requirements and design decisions were agreed on 7 December 2026. The repository is public and currently holds the specification; the code is planned and not written yet.
 
-Intended public repository: [bloodgreedy-sys/Checking-the-proxy-for-Telegram](https://github.com/bloodgreedy-sys/Checking-the-proxy-for-Telegram).
+Repository: [bloodgreedy-sys/Checking-the-proxy-for-Telegram](https://github.com/bloodgreedy-sys/Checking-the-proxy-for-Telegram).
 
 ## Overview
 
