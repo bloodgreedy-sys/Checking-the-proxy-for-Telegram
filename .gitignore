@@ -1,0 +1,60 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Packaging / installers
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+sdist/
+wheels/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller leftovers (keep the committed .spec when it exists)
+*.manifest
+*.spec.bak
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+
+# IDEs and OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Local app state and secrets
+*.local.json
+*.local/
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
